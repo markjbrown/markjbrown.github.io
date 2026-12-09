@@ -11,8 +11,13 @@ is required. Content is rendered statically; Speaking links directly to Sessioni
 
 - `index.md` owns the career-led hero, selected impact, and career breadth;
   `about.md` provides the expanded career background.
-- `_layouts/home.html` places compact supporting project links and recent writing
-  after the career content.
+- `_layouts/home.html` places supporting project links, GitHub activity, featured
+  videos, and writing after the career content. The contribution calendar uses
+  a live GHChart image for `github_username`, with a direct GitHub profile link.
+- `_data/videos.yml` holds selected appearances from the Azure Cosmos DB channel.
+  Add the YouTube video ID, title, series, and numeric view count after confirming
+  Mark appears. Refresh the counts together and update `views_checked`; Jekyll
+  sorts the carousel most-viewed first. No YouTube API key is needed.
 - `_data/projects.yml` is the source of truth for the portfolio. Set `featured`
   to group projects and `home` to select supporting home-page links.
   Preserve the `id` when editing an entry so its portfolio link stays
@@ -33,7 +38,9 @@ is required. Content is rendered statically; Speaking links directly to Sessioni
 - `projects.md` presents the curated portfolio at `/projects/`; the navigation
   label is **Portfolio**. There are no live GitHub API requests.
 - `blog.md` lists posts from `_posts/`. Post dates, tags, and content are rendered
-  by the shared post layout.
+  by the shared post layout. `_data/team_posts.yml` holds links from Mark's
+  Azure Cosmos DB author archive. The home page shows three; the Blog page
+  lists the full selection, newest first. Team articles are not local RSS entries.
 - Speaking links in the main navigation, home page, and footer use the Sessionize
   profile in `_config.yml` under `profile_links`. There is no local Speaking page
   or live session feed.

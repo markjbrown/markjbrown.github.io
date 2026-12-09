@@ -14,6 +14,7 @@
   --cp-accent-soft: rgba(0, 0, 0, 0.04);
   --cp-accent-fg: #ffffff;
   --cp-success: #16a34a;
+  --cp-chart-paper: #fff;
   --cp-danger: #dc2626;
   --cp-warning: #f59e0b;
   --cp-link: var(--cp-accent);
@@ -411,6 +412,102 @@ figcaption span,
   max-width: 44rem;
   margin-bottom: 2rem;
   color: var(--cp-text-soft);
+}
+
+.activity-chart {
+  padding: 1rem;
+  overflow-x: auto;
+  border: 1px solid var(--cp-border);
+  border-radius: 8px;
+  background: var(--cp-chart-paper);
+  color-scheme: light;
+}
+
+.activity-chart img {
+  width: 100%;
+  min-width: 663px;
+}
+
+#video-controls button {
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--cp-border-strong);
+  border-radius: 50%;
+  background: var(--cp-surface);
+  color: var(--cp-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+#video-controls button:hover:not(:disabled) {
+  background: var(--cp-bg-elevated);
+}
+
+#video-controls button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.video-list {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 3rem) / 3);
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 1rem;
+}
+
+.video-list li {
+  scroll-snap-align: start;
+}
+
+.video-link {
+  display: block;
+  color: var(--cp-text);
+  text-decoration: none;
+}
+
+.video-link:focus-visible {
+  outline-offset: -3px;
+}
+
+.video-link img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--cp-bg-elevated);
+  border-radius: 8px;
+}
+
+.video-link .post-meta {
+  display: block;
+  margin-block: 0.85rem 0.4rem;
+}
+
+.video-link h3 {
+  font-size: 1.25rem;
+}
+
+.video-link:is(:hover, :focus-visible) h3 {
+  text-decoration: underline;
+}
+
+.video-footer {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-top: 1rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .video-list {
+    scroll-behavior: smooth;
+  }
 }
 
 .work-row {
@@ -911,6 +1008,10 @@ hr {
 }
 
 @media (max-width: 60rem) {
+  .video-list {
+    grid-auto-columns: 45%;
+  }
+
   .home-hero {
     grid-template-columns: minmax(0, 1fr) 13rem;
     gap: 2rem;
@@ -936,6 +1037,10 @@ hr {
 }
 
 @media (max-width: 45rem) {
+  .video-list {
+    grid-auto-columns: 85%;
+  }
+
   .container {
     width: calc(100% - 2.5rem);
   }

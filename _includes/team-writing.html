@@ -1,0 +1,8 @@
+<section class="section-block" aria-labelledby="team-writing-title">
+  <div class="section-heading">
+    <h2 id="team-writing-title">On the Azure Cosmos DB blog</h2>
+    <a class="text-link" href="https://devblogs.microsoft.com/cosmosdb/author/mjbrown/">My author archive <span aria-hidden="true">↗</span></a>
+  </div>
+  {% assign team_posts = site.data.team_posts | sort: 'date' | reverse %}
+  {% include post-list.html posts=team_posts limit=include.limit %}
+</section>

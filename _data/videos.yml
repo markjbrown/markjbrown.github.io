@@ -1,0 +1,38 @@
+views_checked: "2026-12-08"
+items:
+  - id: 4fSvyQw6luE
+    title: How to use Azure Cosmos DB from your Spring Boot app
+    series: Cosmos DB TV · Ep. 48
+    views: 7591
+  - id: 0alvRmEgIpQ
+    title: CosmosAIGraph – AI-powered graphs and knowledge graphs with Azure Cosmos DB
+    series: Cosmos DB TV · Ep. 95
+    views: 6365
+  - id: RtQFu_YTDs4
+    title: Intro to the Azure Cosmos DB Python SDK
+    series: Cosmos DB TV · Ep. 4
+    views: 5775
+  - id: 6v-SFjqEKVM
+    title: Azure Cosmos DB API for MongoDB
+    series: Cosmos DB TV · Ep. 23
+    views: 4901
+  - id: McZIQhZpvew
+    title: Availability and best practices for the Azure Cosmos DB .NET SDK
+    series: Cosmos DB TV · Ep. 13
+    views: 4710
+  - id: V8dlEvXdGEM
+    title: Intelligent app development with Project Miyagi and Semantic Kernel
+    series: Cosmos DB TV · Ep. 83
+    views: 4587
+  - id: gqULZ4GIRuY
+    title: Data modeling and partitioning patterns in Azure Cosmos DB
+    series: Cosmos DB TV · Ep. 54
+    views: 4246
+  - id: JPbTLgFOf-0
+    title: Model and partition your data in Azure Cosmos DB
+    series: Microsoft Ignite 2021
+    views: 1039
+  - id: wF8xsL4w0_I
+    title: What are embeddings?
+    series: Azure Cosmos DB Shorts
+    views: 668

@@ -20,6 +20,21 @@ layout: default
   </ul>
 </section>
 
+<section class="section-block" aria-labelledby="github-activity-title">
+  <div class="section-heading">
+    <h2 id="github-activity-title">GitHub activity</h2>
+    <a class="text-link" href="https://github.com/{{ site.github_username | escape }}">View my GitHub profile <span aria-hidden="true">↗</span></a>
+  </div>
+  <figure>
+    <div class="activity-chart" role="region" aria-label="Scrollable contribution calendar" tabindex="0">
+      <img src="https://ghchart.rshah.org/{{ site.github_username | escape }}" alt="Daily GitHub contributions by {{ site.github_username | escape }} over the past year" width="663" height="104" loading="lazy">
+    </div>
+    <figcaption class="post-meta">Each square is a day. Darker greens mean more contributions.</figcaption>
+  </figure>
+</section>
+
+{% include video-carousel.html %}
+
 <section class="section-block" aria-labelledby="recent-writing-title">
   <div class="section-heading">
     <div>
@@ -30,3 +45,5 @@ layout: default
   </div>
   {% include post-list.html posts=site.posts limit=3 %}
 </section>
+
+{% include team-writing.html limit=3 %}
