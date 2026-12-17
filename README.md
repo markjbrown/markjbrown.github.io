@@ -9,14 +9,15 @@ is required. Content is rendered statically; Speaking links directly to Sessioni
 
 ## Editing content
 
-- `index.md` introduces Mark, the engineering case studies, product launches,
-  developer sites, and agent optimization vision. `about.md` provides the career background.
+- `index.md` leads with team leadership, followed by product case
+  studies, developer adoption, and a separate DocumentDB technical demo.
+  `about.md` covers current responsibilities, career history, and leadership principles.
 - `_layouts/home.html` adds GitHub activity, featured videos, writing, and
   contact links. The contribution calendar uses
   a live GHChart image for `github_username`, with a direct GitHub profile link.
   Personal activity figures are dated snapshots: use the linked public GitHub
   searches, count distinct commit SHAs across repositories and merged PRs in
-  the same window. The migration tool totals are project-wide: add the download
+  the same window. The migration tool totals in `index.md` are project-wide: add the download
   counts of all public release assets, not unique users. Update dates with counts.
 - `_data/videos.yml` holds selected appearances from the Azure Cosmos DB channel.
   Add the YouTube video ID, title, series, and numeric view count after confirming
@@ -26,8 +27,10 @@ is required. Content is rendered statically; Speaking links directly to Sessioni
   views of distinct public episodes, not the playlist's own view counter.
 - `_data/projects.yml` is the source of truth for the portfolio. Set `featured`
   to group projects and `home: true` for a featured case study. Provide its
-  `short_name`, `headline`, `summary`, and `image` for the homepage list.
-  Studies appear in file order with links to the full-size screenshots.
+  `short_name`, `summary`, and `image` for the homepage list. Set `headline`
+  only when the homepage title should differ from `name`.
+  Studies appear in file order with links to the full-size screenshots. Use
+  `category` to distinguish a launch from a preview, vision, or technical demo.
   Preserve the `id` when editing an entry so its portfolio link stays
   stable. Each entry documents the purpose, developer value, my role, technology,
   repository, and public evidence; role claims should remain specific and

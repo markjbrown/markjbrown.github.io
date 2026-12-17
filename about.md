@@ -10,9 +10,8 @@ image: /assets/img/mark-head.jpg
 
 <div class="about-intro">
   <div class="prose">
-    <p class="lead">I'm Mark Brown, a Principal PM Manager on Microsoft's Azure Cosmos DB team. I bring product and team leadership together with hands-on engineering and a career spent working with developers.</p>
-    <p>Over the past decade I've managed teams of 3 to 6 people. I've helped bring multi-region writes (multi-master), Cosmos DB Mirroring, and Cosmos DB in Microsoft Fabric to market.</p>
-    <p>Technical depth is part of that leadership, not a separate story. Building samples, reviewing contributions, and explaining difficult architecture choices help me understand where a product works well—and where we need to make it better.</p>
+    <p class="lead">I'm Mark Brown, a Principal PM Manager on Microsoft's Azure Cosmos DB team. I lead product managers and work with engineers on the choices that shape how customers use our database.</p>
+    <p>I taught myself to write software in 1992. My first application automated work in a resort's accounting department using a beta of Microsoft Access 1.0. I still like to start with the person doing the work and find out what's getting in their way.</p>
   </div>
   <figure class="about-portrait">
     <img src="{{ '/assets/img/mark-head.jpg' | relative_url }}" alt="Mark Brown smiling outdoors" width="2000" height="1571">
@@ -21,23 +20,22 @@ image: /assets/img/mark-head.jpg
 </div>
 
 <section class="about-section" aria-labelledby="today-title">
-  <div class="section-label"><p class="eyebrow">Today</p><h2 id="today-title">Making complex platforms useful.</h2></div>
+  <div class="section-label"><h2 id="today-title">What I lead today</h2></div>
   <div class="prose">
-    <p>On Cosmos DB, my work centers on helping developers and architects build with distributed data: data modeling and partitioning, resilient applications, vector search, and AI agents. I'm particularly interested in the connections between operational data, analytics, and the developer experience.</p>
-    <p>As the PM overseeing Azure Cosmos DB documentation and the owner of our public <a href="https://github.com/AzureCosmosDB">GitHub organization</a>, I help fellow product managers connect directly with customers. I help them turn customer questions into clearer documentation and code samples that developers can run.</p>
-    <p>I launched our open-source migration tool and guide its contributors. I also brought teams together to build a multi-agent workshop and wrote samples alongside other contributors.</p>
-    <p>I also speak and teach about distributed systems and cloud development. Developer education and advocacy remain an important part of how I listen, communicate, and lead.</p>
-    <p><a class="text-link" href="{{ '/projects/' | relative_url }}">Explore the work and my role in it <span aria-hidden="true">↗</span></a></p>
+    <p>My work spans Microsoft Fabric integration and developer experience. Over the past decade, I've managed teams of three to six people and mentored senior and principal colleagues across product and engineering.</p>
+    <p>With Fabric, the first question was where the customer's application already ran. A team adding analytics to a production database had different needs from one building an application inside Fabric. I owned pricing and feature scope for both offerings.</p>
+    <p>My years in engineering and developer communities taught me how much a working example can do for someone evaluating a platform. Today I <a href="{{ '/' | relative_url }}#developer-experience">build systems that give every PM that reach</a>. I oversee Cosmos DB documentation and manage our public <a href="https://github.com/AzureCosmosDB">GitHub organization</a> so PMs can share what they learn from one customer with many more.</p>
+    <p><a class="text-link" href="{{ '/projects/' | relative_url }}#cosmos-fabric-samples">Explore the Fabric decision <span aria-hidden="true">→</span></a></p>
   </div>
 </section>
 
 <section class="about-section" aria-labelledby="career-title">
-  <div class="section-label"><p class="eyebrow">The path here</p><h2 id="career-title">Built across disciplines.</h2></div>
+  <div class="section-label"><h2 id="career-title">What shaped me</h2></div>
   <div class="career-list">
     <div class="career-entry">
       <p class="eyebrow">2016–present · Microsoft</p>
       <h3>Product management &amp; team leadership</h3>
-      <p>I returned to Microsoft in early 2016, worked on Azure Networking, and then joined Cosmos DB. Today, as a Principal PM Manager, I bring that platform experience to the work of leading people and building for developers.</p>
+      <p>I returned to Microsoft in early 2016, worked on Azure Networking, and then joined Cosmos DB. I helped bring multi-region writes to market so applications could write data closer to users around the world.</p>
     </div>
     <div class="career-entry">
       <p class="eyebrow">2014–2016 · Solliance</p>
@@ -50,19 +48,19 @@ image: /assets/img/mark-head.jpg
       <p>My first Microsoft chapter spanned early mobile and tablet platforms, Virtual Earth and Bing Maps, and the Web Platform team behind IIS, ASP.NET, and WebMatrix. I worked in developer community and evangelism, including as Community Manager for Azure MVPs and Insiders, and in product marketing for Azure Websites and Cache during Azure's early growth.</p>
     </div>
     <div class="career-entry">
-      <p class="eyebrow">Since 1992 · Engineering foundations</p>
-      <h3>Learning by solving real problems</h3>
-      <p>I'm a self-taught developer. My first application automated work in a resort's accounting department using a beta of Microsoft Access 1.0. That led to business-process integration, web development, and message-based e-commerce systems—and a lasting interest in how software makes someone's work better.</p>
+      <p class="eyebrow">1992 · Engineering foundations</p>
+      <h3>Building business software</h3>
+      <p>That first accounting application led me into business-process integration, web development, and message-based e-commerce systems.</p>
     </div>
   </div>
 </section>
 
 <section class="about-section" aria-labelledby="principles-title">
-  <div class="section-label"><p class="eyebrow">Leadership principles</p><h2 id="principles-title">What I come back to.</h2></div>
+  <div class="section-label"><h2 id="principles-title">How I lead</h2></div>
   <div class="principles-list">
-    <div><h3>Make the problem clear.</h3><p>I want teams to understand the customer need, the choices in front of us, and why the work matters—not just the next deliverable.</p></div>
-    <div><h3>Create room for others.</h3><p>I value clear direction and shared ownership. Guiding contributors means helping people bring their expertise to the work, not making every decision myself.</p></div>
-    <div><h3>Keep the feedback loop short.</h3><p>I stay close to code, customers, and community. A working example or an honest conversation often reveals what a presentation cannot.</p></div>
+    <div><h3>Make the problem clear.</h3><p>Our PMs knew how to help customers redesign workloads that had become slow or expensive. The retention challenge was getting that help to more customers than we could reach one at a time. That's why I built <a href="{{ '/projects/' | relative_url }}#coda">CODA</a>.</p></div>
+    <div><h3>Create room for others.</h3><p>When I reviewed our starter samples, I shared what the usage data told us about the applications customers were building. A PM took ownership of translating that insight into a new set of examples. My contribution was helping the PM see the problem from the perspective of a developer evaluating Cosmos DB.</p></div>
+    <div><h3>Keep the feedback loop short.</h3><p>I want PMs to hear from developers directly. A runnable example gives both sides something specific to test and discuss.</p></div>
   </div>
 </section>
 

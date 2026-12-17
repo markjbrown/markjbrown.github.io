@@ -2,9 +2,9 @@
 layout: page
 title: Portfolio
 permalink: /projects/
-heading: "Engineering portfolio"
-intro: "I build diagnostic tools, test distributed systems, and work with open-source contributors. Here's what I built, what I led, and where to find the code."
-description: "A curated portfolio of Mark Brown's open-source leadership, workshops, samples, and architecture contributions, with the scope of his role in each."
+heading: "Selected product and platform work"
+intro: "These are decisions I've made about cloud data platforms, tools I've built to solve customer problems, and ideas I'm testing with working software."
+description: "Mark Brown's work on workload optimization and customer retention, agent analytics, and reverse ETL with Microsoft Fabric and Azure Cosmos DB."
 ---
 
 <section class="portfolio-section" aria-labelledby="featured-projects-title">
@@ -23,7 +23,7 @@ description: "A curated portfolio of Mark Brown's open-source leadership, worksh
 </section>
 
 <section class="section-block" aria-labelledby="shared-projects-title">
-  <h2 id="shared-projects-title">Open source &amp; developer education</h2>
+  <h2 id="shared-projects-title">Open source and technical explorations</h2>
   {% assign featured_projects = site.data.projects | where: 'featured', true | where: 'home', false %}
   {% for project in featured_projects %}
     {% include project.html project=project %}

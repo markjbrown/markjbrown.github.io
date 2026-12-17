@@ -49,11 +49,14 @@
       {% for technology in project.technologies %}<li>{{ technology | escape }}</li>{% endfor %}
     </ul>
     <ul class="project-links">
+      {% if project.id == 'cosmos-fabric-samples' %}
+        <li><a href="https://github.com/AzureCosmosDB/cosmos-fabric-samples">Fabric samples <span aria-hidden="true">↗</span></a></li>
+      {% endif %}
       {% if project.id == 'travel-multi-agent-workshop' %}
         {% capture vision_url %}{% post_url 2026-11-18-beyond-observability-agent-optimization %}{% endcapture %}
         <li><a href="{{ vision_url | relative_url }}">Product vision <span aria-hidden="true">→</span></a></li>
       {% endif %}
-      <li><a href="{{ project.repo }}" aria-label="{{ project.name | escape }} repository">Repository <span aria-hidden="true">↗</span></a></li>
+      <li><a href="{{ project.repo }}" aria-label="{{ project.repo_label | default: 'Repository' | escape }}: {{ project.name | escape }}">{{ project.repo_label | default: 'Repository' | escape }} <span aria-hidden="true">↗</span></a></li>
       {% if project.detail_url %}
         <li><a href="{{ project.detail_url }}" aria-label="{{ project.detail_label | escape }}: {{ project.name | escape }}">{{ project.detail_label | escape }} <span aria-hidden="true">↗</span></a></li>
       {% endif %}

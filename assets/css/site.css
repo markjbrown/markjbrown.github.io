@@ -394,53 +394,21 @@ figcaption span,
   color: var(--cp-text-soft);
 }
 
-.github-summary {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
-  gap: 2rem;
+.leadership {
+  max-width: 46rem;
 }
 
 .leadership p,
-.github-summary p,
-.vision p,
 .section-intro p + p {
   margin-top: 0.85rem;
 }
 
-.launches {
-  margin-top: 1.5rem;
+#developer-experience h3 {
+  margin-top: 2rem;
 }
 
-.launches > p {
-  margin-bottom: 0.85rem;
-}
-
-.launches article {
-  padding-block: 1rem;
-  border-top: 1px solid var(--cp-border);
-}
-
-.launches p {
-  margin-top: 0.3rem;
-}
-
-.developer-sites {
-  display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  gap: 1rem 2rem;
-  margin: 1.5rem 0 0;
-}
-
-.developer-sites dd {
-  margin: 0;
-}
-
-.vision .link-group {
-  margin-top: 1.5rem;
-}
-
-.github-summary {
-  margin-block: 2rem;
+.study .post-meta {
+  margin-bottom: 0.65rem;
 }
 
 .contact {
@@ -1231,9 +1199,7 @@ hr {
   }
 
   .about-intro,
-  .github-summary,
   .study,
-  .developer-sites,
   .about-section,
   .project-body,
   .supporting-projects,
@@ -1255,14 +1221,6 @@ hr {
 
   .study {
     gap: 1.25rem;
-  }
-
-  .developer-sites {
-    gap: 0.3rem;
-  }
-
-  .developer-sites dd {
-    margin-bottom: 1rem;
   }
 
   .prose .lead {

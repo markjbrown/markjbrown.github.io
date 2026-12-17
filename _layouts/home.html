@@ -15,23 +15,12 @@ layout: default
   <div class="home-content">
 {{ content }}
 
-<section class="section-block" aria-labelledby="github-activity-title">
+<section aria-labelledby="github-activity-title">
   <div class="section-heading">
-    <h2 id="github-activity-title">Open source</h2>
+    <h2 id="github-activity-title">My GitHub activity</h2>
     <a class="text-link" href="https://github.com/{{ site.github_username | escape }}">My GitHub profile <span aria-hidden="true">↗</span></a>
   </div>
-  <div class="github-summary">
-    <div>
-      <h3>My GitHub activity</h3>
-      <p>I authored <a href="https://github.com/search?q=author%3A{{ site.github_username }}+is%3Apublic+author-date%3A2025-12-16..2026-12-15&amp;type=commits">689 distinct commits</a> and had <a href="https://github.com/search?q=author%3A{{ site.github_username }}+is%3Apr+is%3Amerged+is%3Apublic+merged%3A2025-12-16..2026-12-15&amp;type=pullrequests">133 pull requests merged</a> in public repositories.</p>
-      <p class="post-meta">December 16, 2025 to December 15, 2026</p>
-    </div>
-    <div>
-      <h3>Cosmos DB Data Migration Tool</h3>
-      <p>I launched this project with community contributors and serve as lead maintainer. The project has <a href="https://github.com/AzureCosmosDB/data-migration-desktop-tool/releases">229,670 release downloads</a>, 212 stars, and 74 forks.</p>
-      <p class="post-meta">Project totals as of December 16, 2026</p>
-    </div>
-  </div>
+  <p class="section-intro">From December 16, 2025 to December 15, 2026, I authored <a href="https://github.com/search?q=author%3A{{ site.github_username }}+is%3Apublic+author-date%3A2025-12-16..2026-12-15&amp;type=commits">689 distinct commits</a> and had <a href="https://github.com/search?q=author%3A{{ site.github_username }}+is%3Apr+is%3Amerged+is%3Apublic+merged%3A2025-12-16..2026-12-15&amp;type=pullrequests">133 pull requests merged</a> in public repositories.</p>
   <figure>
     <div class="activity-chart" role="region" aria-label="Scrollable contribution calendar" tabindex="0">
       <img src="https://ghchart.rshah.org/{{ site.github_username | escape }}" alt="Daily GitHub contributions by {{ site.github_username | escape }} over the past year" width="663" height="104" loading="lazy">

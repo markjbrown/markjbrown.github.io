@@ -19,8 +19,8 @@ to market while continuing to write software and teach developers.
 ## Positioning
 
 Technical product leadership comes first. Hands-on engineering differentiates
-Mark's work, from customer diagnostics to cross-cloud database demonstrations
-and an agent optimization reference implementation.
+Mark's work, from optimizing workloads to help retain customers to testing
+agent behavior and serving analytics in applications.
 
 ## Capabilities and Constraints
 
