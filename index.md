@@ -12,8 +12,9 @@ image: /assets/img/mark-head.jpg
 
 <section class="section-block leadership" id="leadership" aria-labelledby="leadership-title">
   <h2 id="leadership-title">How I lead</h2>
-  <p>Our starter samples showed how to use a database. Developers evaluating Cosmos DB wanted to see something closer to the application they planned to build.</p>
-  <p>I shared what our usage data told us about the workloads customers were building. A PM on my team took the lead on a new set of samples based on those workloads.</p>
+  <p>I want the PMs on my team to be able to explain a product decision to the customer who has to live with it and the engineer who has to build it.</p>
+  <p>I owned pricing and feature scope for Cosmos DB in Microsoft Fabric and Cosmos DB Mirroring. One question shaped my thinking: Why ask customers to move a mission-critical database just to run analytics? Mirroring let them keep their applications in place and scale analytics independently.</p>
+  <p>My job is to help PMs work through those trade-offs, then give them room to make the call.</p>
   <p><a class="text-link" href="{{ '/about/' | relative_url }}#principles-title">My leadership principles <span aria-hidden="true">→</span></a></p>
 </section>
 
