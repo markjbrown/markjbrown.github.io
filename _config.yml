@@ -1,9 +1,9 @@
-title: Mark Brown — Product & Team Leadership
+title: Mark Brown — Technical Product Leadership
 author: Mark Brown
 description: >-
-  Product leadership, grounded in building. Mark Brown is a Principal PM Manager
-  on Microsoft Azure Cosmos DB, bringing together team leadership, engineering,
-  and developer experience.
+  Mark Brown is a Principal PM Manager on Microsoft Azure Cosmos DB.
+  Explore his product launches, open-source projects, and writing on
+  distributed databases and AI.
 baseurl: ""
 url: "https://markjbrown.com"
 github_username: markjbrown
@@ -32,11 +32,12 @@ plugins:
   - jekyll-sitemap
 
 header_pages:
-  - about.md
   - projects.md
+  - about.md
   - blog.md
 
 exclude:
+  - PRODUCT.md
   - README.md
   - Gemfile
   - Gemfile.lock

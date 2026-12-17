@@ -1,0 +1,16 @@
+<fieldset class="switchover">
+  <legend>Where does the next booking go?</legend>
+  <p>Simulate a planned switchover between two healthy clusters. This illustration doesn't connect to a live database.</p>
+  <input type="radio" id="azure-primary" name="primary" checked>
+  <label for="azure-primary">Before promotion</label>
+  <input type="radio" id="aws-primary" name="primary">
+  <label for="aws-primary">After promotion</label>
+  <div class="routing" aria-live="polite">
+    <div class="cluster-roles">
+      <div>Azure (AKS) <strong class="before">Primary</strong><span class="after">Former primary</span></div>
+      <div>AWS (EKS) <span class="before">Replica</span><strong class="after">Primary</strong></div>
+    </div>
+    <p class="before"><strong>Azure (AKS) accepts writes.</strong> PostgreSQL streams the changes to the AWS replica. Check replication lag before promoting it.</p>
+    <p class="after"><strong>AWS (EKS) accepts writes.</strong> After promotion, the booking workload connects to the new primary. External DNS changes are a separate step.</p>
+  </div>
+</fieldset>

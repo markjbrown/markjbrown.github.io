@@ -1,35 +1,42 @@
 ---
 layout: default
 ---
-{{ content }}
-
-<section class="section-block" aria-labelledby="selected-work-title">
-  <div class="section-heading">
-    <div>
-      <p class="eyebrow">Supporting work</p>
-      <h2 id="selected-work-title">Selected work</h2>
+{% assign linkedin = site.profile_links | where: 'title', 'LinkedIn' | first %}
+<div class="home-layout">
+  <header class="profile">
+    <img src="{{ page.image | relative_url }}" alt="Mark Brown smiling outdoors" width="2000" height="1571" fetchpriority="high">
+    <p class="profile-name">{{ site.author | escape }}</p>
+    <p>Principal PM Manager<br> Azure Cosmos DB<br> Microsoft</p>
+    <div class="profile-links">
+      <a href="https://github.com/{{ site.github_username | escape }}">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="{{ linkedin.url | escape }}">LinkedIn <span aria-hidden="true">↗</span></a>
     </div>
-    <a class="text-link" href="{{ '/projects/' | relative_url }}">Explore the portfolio <span aria-hidden="true">↗</span></a>
-  </div>
-  <p class="section-intro">A few hands-on examples from my product and community work.</p>
-  <ul class="inline-links" role="list">
-    {% assign selected_projects = site.data.projects | where: 'home', true %}
-    {% for project in selected_projects %}
-      <li><a href="{{ '/projects/' | relative_url }}#{{ project.id | escape }}">{{ project.name | escape }} <span aria-hidden="true">↗</span></a></li>
-    {% endfor %}
-  </ul>
-</section>
+  </header>
+  <div class="home-content">
+{{ content }}
 
 <section class="section-block" aria-labelledby="github-activity-title">
   <div class="section-heading">
-    <h2 id="github-activity-title">GitHub activity</h2>
-    <a class="text-link" href="https://github.com/{{ site.github_username | escape }}">View my GitHub profile <span aria-hidden="true">↗</span></a>
+    <h2 id="github-activity-title">Open source</h2>
+    <a class="text-link" href="https://github.com/{{ site.github_username | escape }}">My GitHub profile <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="github-summary">
+    <div>
+      <h3>My GitHub activity</h3>
+      <p>I authored <a href="https://github.com/search?q=author%3A{{ site.github_username }}+is%3Apublic+author-date%3A2025-12-16..2026-12-15&amp;type=commits">689 distinct commits</a> and had <a href="https://github.com/search?q=author%3A{{ site.github_username }}+is%3Apr+is%3Amerged+is%3Apublic+merged%3A2025-12-16..2026-12-15&amp;type=pullrequests">133 pull requests merged</a> in public repositories.</p>
+      <p class="post-meta">December 16, 2025 to December 15, 2026</p>
+    </div>
+    <div>
+      <h3>Cosmos DB Data Migration Tool</h3>
+      <p>I launched this project with community contributors and serve as lead maintainer. The project has <a href="https://github.com/AzureCosmosDB/data-migration-desktop-tool/releases">229,670 release downloads</a>, 212 stars, and 74 forks.</p>
+      <p class="post-meta">Project totals as of December 16, 2026</p>
+    </div>
   </div>
   <figure>
     <div class="activity-chart" role="region" aria-label="Scrollable contribution calendar" tabindex="0">
       <img src="https://ghchart.rshah.org/{{ site.github_username | escape }}" alt="Daily GitHub contributions by {{ site.github_username | escape }} over the past year" width="663" height="104" loading="lazy">
     </div>
-    <figcaption class="post-meta">Each square is a day. Darker greens mean more contributions.</figcaption>
+    <figcaption class="post-meta">My rolling year of GitHub contributions. Darker green means more activity.</figcaption>
   </figure>
 </section>
 
@@ -37,13 +44,20 @@ layout: default
 
 <section class="section-block" aria-labelledby="recent-writing-title">
   <div class="section-heading">
-    <div>
-      <p class="eyebrow">Notes from practice</p>
-      <h2 id="recent-writing-title">Recent writing</h2>
-    </div>
+    <h2 id="recent-writing-title">Recent writing</h2>
     <a class="text-link" href="{{ '/blog/' | relative_url }}">All writing <span aria-hidden="true">↗</span></a>
   </div>
   {% include post-list.html posts=site.posts limit=3 %}
 </section>
 
 {% include team-writing.html limit=3 %}
+
+<section class="section-block contact" aria-labelledby="contact-title">
+  <h2 id="contact-title">Let's talk.</h2>
+  <div class="link-group">
+    <a class="button-link" href="{{ linkedin.url | escape }}">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href="{{ '/about/' | relative_url }}#career-title">Career history <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+  </div>
+</div>

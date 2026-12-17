@@ -11,7 +11,7 @@ image: /assets/img/mark-head.jpg
 <div class="about-intro">
   <div class="prose">
     <p class="lead">I'm Mark Brown, a Principal PM Manager on Microsoft's Azure Cosmos DB team. I bring product and team leadership together with hands-on engineering and a career spent working with developers.</p>
-    <p>I've worked across product management, software engineering, cloud architecture, developer marketing, and community. That breadth shapes how I lead: connect customer needs to product direction, help people do their best work, and bring contributors together across organizational boundaries.</p>
+    <p>Over the past decade I've managed teams of 3 to 6 people. I've helped bring multi-region writes (multi-master), Cosmos DB Mirroring, and Cosmos DB in Microsoft Fabric to market.</p>
     <p>Technical depth is part of that leadership, not a separate story. Building samples, reviewing contributions, and explaining difficult architecture choices help me understand where a product works well—and where we need to make it better.</p>
   </div>
   <figure class="about-portrait">
@@ -24,7 +24,8 @@ image: /assets/img/mark-head.jpg
   <div class="section-label"><p class="eyebrow">Today</p><h2 id="today-title">Making complex platforms useful.</h2></div>
   <div class="prose">
     <p>On Cosmos DB, my work centers on helping developers and architects build with distributed data: data modeling and partitioning, resilient applications, vector search, and AI agents. I'm particularly interested in the connections between operational data, analytics, and the developer experience.</p>
-    <p>I work through both people and practical deliverables. I've launched an open-source migration tool and guide its contributors, initiated a multi-agent workshop with cross-organizational participation, and authored samples alongside other contributors. These are tangible examples of how I connect product priorities with tools people can learn from and use.</p>
+    <p>As the PM overseeing Azure Cosmos DB documentation and the owner of our public <a href="https://github.com/AzureCosmosDB">GitHub organization</a>, I help fellow product managers connect directly with customers. I help them turn customer questions into clearer documentation and code samples that developers can run.</p>
+    <p>I launched our open-source migration tool and guide its contributors. I also brought teams together to build a multi-agent workshop and wrote samples alongside other contributors.</p>
     <p>I also speak and teach about distributed systems and cloud development. Developer education and advocacy remain an important part of how I listen, communicate, and lead.</p>
     <p><a class="text-link" href="{{ '/projects/' | relative_url }}">Explore the work and my role in it <span aria-hidden="true">↗</span></a></p>
   </div>

@@ -1,12 +1,16 @@
 <section class="section-block" aria-labelledby="video-title">
   <div class="section-heading">
-    <h2 id="video-title">On camera with Azure Cosmos DB</h2>
+    <h2 id="video-title">Speaking &amp; Cosmos DB TV</h2>
     <div id="video-controls" hidden>
       <button type="button" aria-label="Previous video" aria-controls="video-list" disabled>←</button>
       <button type="button" aria-label="Next video" aria-controls="video-list">→</button>
     </div>
   </div>
-  <p class="section-intro">I created Cosmos DB TV to talk with the people building and using the database. Here are a few of those conversations, alongside other appearances on our team’s YouTube channel.</p>
+  {% assign speaking = site.profile_links | where: 'title', 'Speaking' | first %}
+  <div class="section-intro">
+    <p>In about 25 years at Microsoft, I've given roughly <strong>100 conference talks and workshops</strong>. <a href="{{ speaking.url | escape }}">See my speaking topics <span aria-hidden="true">↗</span></a></p>
+    <p>I created <a href="https://www.youtube.com/playlist?list=PLmamF3YkHLoKMzT3gP4oqHiJbjMaiiLEh">Cosmos DB TV</a> to talk with the people building and using the database. As of December 2026, the show's <strong>105 public episodes</strong> have about <strong>180,000 combined views</strong>.</p>
+  </div>
   {% assign videos = site.data.videos.items | sort: 'views' | reverse %}
   <ol class="video-list" id="video-list" aria-label="Featured videos, most viewed first">
     {% for video in videos %}

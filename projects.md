@@ -2,18 +2,29 @@
 layout: page
 title: Portfolio
 permalink: /projects/
-eyebrow: Selected work
-heading: "Product direction. Practical proof."
-intro: "I lead, build, and contribute. These public projects show different parts of that work—from guiding open-source contributors to making complex platforms easier to use."
+heading: "Engineering portfolio"
+intro: "I build diagnostic tools, test distributed systems, and work with open-source contributors. Here's what I built, what I led, and where to find the code."
 description: "A curated portfolio of Mark Brown's open-source leadership, workshops, samples, and architecture contributions, with the scope of his role in each."
 ---
 
 <section class="portfolio-section" aria-labelledby="featured-projects-title">
   <div class="section-heading">
-    <h2 id="featured-projects-title">Featured projects</h2>
-    <p class="section-aside">Shared work. Specific contributions.</p>
+    <h2 id="featured-projects-title">Case studies</h2>
   </div>
-  {% assign featured_projects = site.data.projects | where: 'featured', true %}
+  {% assign studies = site.data.projects | where: 'home', true %}
+  <ul class="inline-links">
+    {% for project in studies %}
+      <li><a href="#{{ project.id }}">{{ project.short_name | escape }} <span aria-hidden="true">↓</span></a></li>
+    {% endfor %}
+  </ul>
+  {% for project in studies %}
+    {% include project.html project=project %}
+  {% endfor %}
+</section>
+
+<section class="section-block" aria-labelledby="shared-projects-title">
+  <h2 id="shared-projects-title">Open source &amp; developer education</h2>
+  {% assign featured_projects = site.data.projects | where: 'featured', true | where: 'home', false %}
   {% for project in featured_projects %}
     {% include project.html project=project %}
   {% endfor %}
@@ -22,7 +33,6 @@ description: "A curated portfolio of Mark Brown's open-source leadership, worksh
 <section class="section-block" aria-labelledby="supporting-projects-title">
   <div class="section-heading">
     <div>
-      <p class="eyebrow">More from the workbench</p>
       <h2 id="supporting-projects-title">Architecture &amp; deployment</h2>
     </div>
   </div>

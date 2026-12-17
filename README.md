@@ -9,17 +9,25 @@ is required. Content is rendered statically; Speaking links directly to Sessioni
 
 ## Editing content
 
-- `index.md` owns the career-led hero, selected impact, and career breadth;
-  `about.md` provides the expanded career background.
-- `_layouts/home.html` places supporting project links, GitHub activity, featured
-  videos, and writing after the career content. The contribution calendar uses
+- `index.md` introduces Mark, the engineering case studies, product launches,
+  developer sites, and agent optimization vision. `about.md` provides the career background.
+- `_layouts/home.html` adds GitHub activity, featured videos, writing, and
+  contact links. The contribution calendar uses
   a live GHChart image for `github_username`, with a direct GitHub profile link.
+  Personal activity figures are dated snapshots: use the linked public GitHub
+  searches, count distinct commit SHAs across repositories and merged PRs in
+  the same window. The migration tool totals are project-wide: add the download
+  counts of all public release assets, not unique users. Update dates with counts.
 - `_data/videos.yml` holds selected appearances from the Azure Cosmos DB channel.
   Add the YouTube video ID, title, series, and numeric view count after confirming
   Mark appears. Refresh the counts together and update `views_checked`; Jekyll
   sorts the carousel most-viewed first. No YouTube API key is needed.
+  The series estimate in `_includes/video-carousel.html` sums the displayed
+  views of distinct public episodes, not the playlist's own view counter.
 - `_data/projects.yml` is the source of truth for the portfolio. Set `featured`
-  to group projects and `home` to select supporting home-page links.
+  to group projects and `home: true` for a featured case study. Provide its
+  `short_name`, `headline`, `summary`, and `image` for the homepage list.
+  Studies appear in file order with links to the full-size screenshots.
   Preserve the `id` when editing an entry so its portfolio link stays
   stable. Each entry documents the purpose, developer value, my role, technology,
   repository, and public evidence; role claims should remain specific and
@@ -32,7 +40,7 @@ is required. Content is rendered statically; Speaking links directly to Sessioni
   wide screens and stack below it on smaller screens, preserving their aspect
   ratio within bounded dimensions without cropping or enlarging small originals.
   The image and its **View full-size image** link open the local original;
-  internal asset URLs use `relative_url`. Home-page selected work stays text-only.
+  internal asset URLs use `relative_url`.
   Optional `sample_highlight.heading` and `sample_highlight.description` call out
   an example within an existing project without changing its role attribution.
 - `projects.md` presents the curated portfolio at `/projects/`; the navigation

@@ -1,14 +1,18 @@
 {% assign project = include.project %}
-<article id="{{ project.id }}" class="project{% if include.compact %} project-compact{% endif %}" aria-labelledby="{{ project.id }}-title">
+<article id="{{ project.id }}" class="project{% if project.home %} case-study{% endif %}{% if include.compact %} project-compact{% endif %}" aria-labelledby="{{ project.id }}-title">
   <header class="project-header">
-    <p class="eyebrow">{{ project.category | escape }}</p>
     <h3 id="{{ project.id }}-title">{{ project.name | escape }}</h3>
+    <p class="section-aside">{{ project.category | escape }}</p>
   </header>
   {% if project.image %}
   <div class="project-content-with-media">
     <div class="project-narrative">
   {% endif %}
   <div class="project-body">
+    <div class="project-role">
+      <h4>My role</h4>
+      <p>{{ project.role | escape }}</p>
+    </div>
     <div class="project-purpose">
       <p>{{ project.description | escape }}</p>
       <p class="project-value">{{ project.value | escape }}</p>
@@ -18,10 +22,6 @@
         <p>{{ project.sample_highlight.description | escape }}</p>
       </div>
       {% endif %}
-    </div>
-    <div class="project-role">
-      <h4>My role</h4>
-      <p>{{ project.role | escape }}</p>
     </div>
   </div>
   {% if project.note %}<p class="project-note">{{ project.note | escape }}</p>{% endif %}
@@ -41,11 +41,18 @@
     </figure>
   </div>
   {% endif %}
+  {% if project.id == 'documentdb-local-to-multicloud' %}
+    {% include switchover.html %}
+  {% endif %}
   <footer class="project-footer">
     <ul class="tag-list" aria-label="Technologies">
       {% for technology in project.technologies %}<li>{{ technology | escape }}</li>{% endfor %}
     </ul>
     <ul class="project-links">
+      {% if project.id == 'travel-multi-agent-workshop' %}
+        {% capture vision_url %}{% post_url 2026-11-18-beyond-observability-agent-optimization %}{% endcapture %}
+        <li><a href="{{ vision_url | relative_url }}">Product vision <span aria-hidden="true">→</span></a></li>
+      {% endif %}
       <li><a href="{{ project.repo }}" aria-label="{{ project.name | escape }} repository">Repository <span aria-hidden="true">↗</span></a></li>
       {% if project.detail_url %}
         <li><a href="{{ project.detail_url }}" aria-label="{{ project.detail_label | escape }}: {{ project.name | escape }}">{{ project.detail_label | escape }} <span aria-hidden="true">↗</span></a></li>

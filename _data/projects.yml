@@ -3,7 +3,9 @@
   category: Customer-focused diagnostics
   featured: true
   home: true
-  summary: Making scale-out database performance and cost easier to understand, with evidence-backed diagnostics and practical recommendations.
+  short_name: CODA
+  headline: "CODA: diagnosing slow Cosmos DB workloads"
+  summary: A hot partition and an expensive query can look alike. I built CODA to help developers tell them apart. Its diagnostics now ship in the Cosmos DB extension for VS Code.
   description: A local, read-only diagnostic app that turns Cosmos DB for NoSQL configuration, metrics, and optional query logs into recommendations for throughput, partitioning, query efficiency, and cost.
   value: Helps customers understand why their applications are slow or expensive, distinguish capacity shortages from hot partitions and inefficient queries, and evaluate targeted changes instead of simply adding throughput. Estimates savings when usable cost evidence is available.
   role: Created CODA because customers often struggle to understand and optimize the performance and cost of applications built on scale-out databases. Its diagnostic capabilities are now shipping to customers in the Cosmos DB VS Code Extension, with broader adoption planned across additional customer experiences.
@@ -28,14 +30,16 @@
   name: "DocumentDB: From Localhost to Multi-Cloud"
   category: PostgreSQL on Kubernetes
   featured: true
-  home: false
-  summary: PostgreSQL on Kubernetes, with DocumentDB, cross-cloud replication, and hands-on failover between Azure and AWS.
+  home: true
+  short_name: DocumentDB
+  headline: DocumentDB across Azure and AWS
+  summary: I built a booking simulator and a monitor that shows replication lag as database writes move from Azure to AWS during a planned switchover.
   description: A hands-on demo of open-source DocumentDB, powered by PostgreSQL on Kubernetes. The DocumentDB operator builds on CloudNativePG to manage primary and replica clusters across Azure Kubernetes Service (AKS) and Amazon Elastic Kubernetes Service (EKS).
-  value: Makes database resilience visible through a live travel-booking workload, replication-lag monitoring, and cross-cloud failover. Developers can start locally with Docker and HNSW vector search, then explore how the database behaves across clouds.
+  value: Developers can start locally with Docker and HNSW vector search, then explore replication across clouds with a live booking workload.
   role: Built the demo experience, including the live monitor, booking workload generator, and Grafana observability. Adapted the upstream DocumentDB multi-cloud deployment for an AKS-and-EKS walkthrough.
   sample_highlight:
-    heading: "In focus: Cross-cloud failover"
-    description: PostgreSQL write-ahead logs (WAL) stream between clouds over an Istio mesh with mutual TLS. The monitor lets you promote a replica to primary with one click and watch writes move to the new primary. Grafana dashboards expose replication and workload metrics, while replica rebuild controls demonstrate recovery.
+    heading: A planned switchover
+    description: PostgreSQL write-ahead logs stream over an Istio mesh with mutual TLS. The monitor checks replication health before promoting a replica. The old primary must still be available. A failed primary requires a separate disaster recovery procedure.
   note: Built for hands-on learning and live demonstrations; production use requires additional hardening.
   technologies: [PostgreSQL, Kubernetes, DocumentDB, CloudNativePG, AKS, EKS, Istio, Grafana]
   repo: https://github.com/AzureCosmosDB/documentdb-local-to-multicloud
@@ -47,13 +51,13 @@
     width: 1536
     height: 1000
     alt: DocumentDB Multi-Cloud Monitor shows an Azure primary, Azure and AWS replicas, replication-lag metrics, and controls to promote or rebuild replicas.
-    caption: Multi-cloud topology with primary and replica health, WAL replication lag, and one-click failover and recovery controls.
+    caption: The monitor shows the primary, replica health, replication lag, and promotion controls.
 
 - id: data-migration-tool
   name: Azure Cosmos DB Data Migration Tool
   category: Open-source stewardship
   featured: true
-  home: true
+  home: false
   summary: A practical path into and out of Cosmos DB, with an extensible tool shaped by open-source contributors.
   description: Extensible, cross-platform import and export with configurable sources and sinks.
   value: Gives developers a way to move data between systems and extend the tool for additional formats and sources.
@@ -75,7 +79,7 @@
   name: Banking Multi-Agent Workshop
   category: Cross-team initiative
   featured: true
-  home: true
+  home: false
   summary: A guided way to learn agent collaboration through banking scenarios, exercises, and reference solutions.
   description: Banking scenarios that teach agent collaboration in LangGraph and Microsoft Agent Framework through exercises and reference solutions.
   value: Helps developers work through multi-agent patterns in a concrete domain instead of starting with a blank project.
@@ -97,7 +101,7 @@
   name: Cosmos DB in Fabric Samples
   category: Connecting product experiences
   featured: true
-  home: true
+  home: false
   summary: Working examples that connect operational data with analytics and AI across Cosmos DB and Microsoft Fabric.
   description: Samples covering CRUD, vector search, Spark, Power BI, reverse ETL, and translytical workflows.
   value: Gives developers concrete ways to explore how operational data, analytics, and AI fit together.
@@ -119,7 +123,13 @@
   name: Travel Multi-Agent Workshop
   category: Extending a shared platform
   featured: true
-  home: false
+  home: true
+  short_name: Agent optimization
+  headline: Measuring how well an AI agent works
+  summary: I turned a product vision into a travel workshop where developers can compare agent behavior across models and workflows using Cosmos DB and Fabric.
+  sample_highlight:
+    heading: Testing a product vision
+    description: The workshop brings memory and execution data into Fabric so developers can compare model choices and outcomes. It demonstrates how to review and reverse changes before making them permanent. This is a reference implementation, not a product roadmap.
   description: A build-along travel assistant with persistent agent memory and optional Fabric modules for observability, analytics, optimization, and reverse ETL.
   value: Lets developers explore how agent memory and analytical feedback can inform governed, reversible actions.
   role: Created the workshop/sample experience and all of the infrastructure deployment. Drove the agent analytics and optimization expansion, connecting persistent memory with Fabric insights and governed, reversible actions.
