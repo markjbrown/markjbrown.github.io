@@ -441,6 +441,9 @@ figcaption span,
 .section-intro {
   max-width: 44rem;
   margin-bottom: 2rem;
+}
+
+.home-content .section-intro {
   color: var(--cp-text-soft);
 }
 
@@ -710,11 +713,6 @@ figcaption span,
   padding-block: 0.35rem;
 }
 
-.section-aside {
-  color: var(--cp-text-soft);
-  font-size: 1rem;
-}
-
 .project {
   padding-block: 2.5rem;
   border-top: 1px solid var(--cp-border);
@@ -736,7 +734,7 @@ figcaption span,
 
 .project-header .section-aside {
   margin-top: 0.5rem;
-  color: var(--cp-accent);
+  font-size: 1rem;
 }
 
 .project-body {
@@ -851,7 +849,6 @@ figcaption span,
 
 .project-media figcaption {
   margin-top: 0.75rem;
-  color: var(--cp-text-soft);
   font-size: 0.875rem;
 }
 
@@ -867,7 +864,6 @@ figcaption span,
 
 .project-value {
   margin-top: 0.65rem;
-  color: var(--cp-text-soft);
 }
 
 .project-role h4 {
@@ -876,9 +872,6 @@ figcaption span,
 
 .project-note {
   margin-top: 1.5rem;
-  padding: 0.75rem 1rem;
-  background: var(--cp-bg-elevated);
-  font-size: 1rem;
 }
 
 .project-footer {
@@ -899,9 +892,13 @@ figcaption span,
   border: 1px solid var(--cp-border);
   border-radius: 5px;
   background: var(--cp-bg-elevated);
-  color: var(--cp-text-soft);
   font-family: var(--font-mono);
   font-size: 0.8rem;
+}
+
+.post-preview .tag-list li,
+.post-header .tag-list li {
+  color: var(--cp-text-soft);
   line-height: 1.5;
 }
 
@@ -946,7 +943,6 @@ figcaption span,
 .portfolio-end p {
   max-width: 43rem;
   margin-bottom: 1rem;
-  color: var(--cp-text-soft);
 }
 
 .post-list {

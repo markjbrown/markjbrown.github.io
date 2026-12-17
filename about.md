@@ -23,9 +23,9 @@ image: /assets/img/mark-head.jpg
   <div class="section-label"><h2 id="today-title">What I lead today</h2></div>
   <div class="prose">
     <p>My work spans Microsoft Fabric integration and developer experience. Over the past decade, I've managed teams of three to six people and mentored senior and principal colleagues across product and engineering.</p>
-    <p>With Fabric, the first question was where the customer's application already ran. A team adding analytics to a production database had different needs from one building an application inside Fabric. I owned pricing and feature scope for both offerings.</p>
+    <p>I owned pricing and feature scope for Cosmos DB in Microsoft Fabric and Cosmos DB Mirroring. I also helped shape how we explained the choice to customers. A team adding analytics to a production database had different needs from one building an application inside Fabric.</p>
     <p>My years in engineering and developer communities taught me how much a working example can do for someone evaluating a platform. Today I <a href="{{ '/' | relative_url }}#developer-experience">build systems that give every PM that reach</a>. I oversee Cosmos DB documentation and manage our public <a href="https://github.com/AzureCosmosDB">GitHub organization</a> so PMs can share what they learn from one customer with many more.</p>
-    <p><a class="text-link" href="{{ '/projects/' | relative_url }}#cosmos-fabric-samples">Explore the Fabric decision <span aria-hidden="true">→</span></a></p>
+    <p><a class="text-link" href="{{ '/projects/' | relative_url }}#cosmos-fabric-samples">How customer usage inspired a new way to search Fabric data <span aria-hidden="true">→</span></a></p>
   </div>
 </section>
 

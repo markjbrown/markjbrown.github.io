@@ -11,7 +11,6 @@
   sample_highlight:
     heading: From a finding to a design change
     description: If one partition handles most of the traffic, buying more throughput can leave the workload just as uneven. CODA identifies the imbalance. An AI assistant can then use the matching Cosmos DB Agent Kit guidance to recommend how to distribute the work more evenly.
-  note: CODA is read-only. It flags checks it couldn't complete, and customers decide which changes to make.
   technologies: [Python, FastAPI, Cosmos DB, Azure Monitor, MCP, Cosmos DB Agent Kit]
   repo: https://github.com/AzureCosmosDB/coda
   detail_label: How CODA works with Agent Kit
@@ -97,22 +96,23 @@
     source_url: https://github.com/AzureCosmosDB/banking-multi-agent-workshop/blob/WorkShop_v2_PythonLangGraph/01_exercises/media/Multi-agent.png
 
 - id: travel-multi-agent-workshop
-  name: "Agent analytics and optimization: Travel Multi-Agent Workshop"
+  name: "Beyond observability: improving AI agents in production"
   category: Product vision and reference implementation
   featured: true
   home: true
   short_name: Agent analytics and optimization
   headline: Agent analytics and optimization
-  summary: An AI model can cost less per request but more per resolved support case. My product vision connects changes in models, memory, and workflows to business outcomes so teams can decide which changes are worth shipping.
+  summary: An AI model can cost less per request but more per resolved support case. My product vision gives teams a way to test changes to their agents and keep improving business outcomes after launch.
+  role_heading: Why I built it
+  role: Observability helps engineers understand what an agent did. I wanted to give product teams a way to decide what to change next, based on the business results their agents deliver in production.
+  description: Imagine a support agent that closes cases faster. If customers come back a week later with the same problem, did service improve? I'd measure repeat contacts and cost per resolved issue across thousands of conversations.
+  value: I wrote a product vision for making that feedback part of how teams run AI applications. Teams test a change to the model, memory, or workflow, measure its effect on those outcomes, and decide whether to keep it or roll it back. Each round informs the next.
   sample_highlight:
-    heading: Testing a product vision
-    description: The workshop brings memory and execution data into Fabric so developers can compare model choices and outcomes. It demonstrates how to review and reverse changes before making them permanent. This is a reference implementation, not a product roadmap.
-  description: A build-along travel assistant with persistent agent memory and optional Fabric modules for observability, analytics, optimization, and reverse ETL.
-  value: Lets developers explore how agent memory and analytical feedback can inform governed, reversible actions.
-  role: I wrote the product vision, created the workshop and its deployment infrastructure, and led the expansion into analytics and optimization. The workshop gives developers a way to test the ideas in a running application.
+    heading: Putting the idea to work
+    description: I built a multi-agent travel workshop and led its expansion into analytics and optimization. Using Cosmos DB and Microsoft Fabric, teams can change how the application selects a model and compare performance and cost before and after the change.
   technologies: [LangGraph, Azure AI Foundry, Cosmos DB, Microsoft Fabric]
   repo: https://github.com/AzureCosmosDB/travel-multi-agent-workshop
-  detail_label: Contribution
+  detail_label: My contribution
   detail_url: https://github.com/AzureCosmosDB/travel-multi-agent-workshop/pull/74
   evidence_url: https://github.com/AzureCosmosDB/travel-multi-agent-workshop/pull/74
   image:
@@ -124,24 +124,25 @@
     source_url: https://github.com/AzureCosmosDB/travel-multi-agent-workshop/blob/main/analytics/media/portal/portal-01-overview.png
 
 - id: cosmos-fabric-samples
-  name: "Fabric reverse ETL: serving customer profiles with Cosmos DB"
+  name: "Fabric reverse ETL: low-latency semantic search with Cosmos DB"
   category: Customer 360 reference application
   featured: true
   home: true
   short_name: Fabric reverse ETL
-  headline: Fabric reverse ETL with Cosmos DB
-  summary: How can a sales team search for customers by buying behavior? This sample turns sales data into customer profiles in Fabric, then writes them to Cosmos DB for natural-language search.
-  role: I owned pricing and feature scope for Cosmos DB in Microsoft Fabric and Cosmos DB Mirroring. I also helped shape how we explained the choice to customers.
-  description: Customers running critical applications on Azure Cosmos DB wanted to analyze their data without moving those applications or maintaining a custom data pipeline. Mirroring copies the data into OneLake so analytics and operational workloads can scale independently. Teams building inside Fabric can create a native Cosmos DB database in their workspace.
-  value: Both products became generally available in November 2025. In our launch announcement, Kinectify's CTO explained that avoiding a custom data pipeline let the team explore new uses for Fabric.
+  headline: Semantic search over Fabric data
+  summary: I saw customers using Cosmos DB to serve data from OneLake to their applications. Why not use its built-in vector search to let people search that data by meaning and still get low-latency responses?
+  role_heading: The opportunity I saw
+  role: I noticed customers were already moving data from Microsoft Fabric's OneLake into Azure Cosmos DB so their applications could retrieve it quickly.
+  description: Cosmos DB already had vector search. That gave me an idea. Could we use the same database to let people search their Fabric data by meaning, without giving up the low latency their applications needed?
+  value: Imagine a sales rep looking for “wholesale customers who buy in bulk.” Instead of guessing which filters to use, they could find accounts based on purchasing patterns, even if those exact words never appeared in the sales records.
   sample_highlight:
-    heading: Getting insights back into the application
-    description: Reverse ETL moves data in the other direction. A Spark notebook in Fabric builds customer profiles from sales history, generates summaries and embeddings, and writes them to Cosmos DB. The sample app uses vector search to find customers with similar buying patterns.
+    heading: Why reverse ETL makes this practical
+    description: Fabric does the heavy work ahead of time. A Spark notebook turns sales history into customer profiles, generates summaries and embeddings, and writes them to Cosmos DB. When someone searches, Cosmos DB ranks the profiles by similarity without making the user wait for an analytics job.
   note: I created the Fabric samples gallery, wrote most of its examples, and guided other contributors.
   technologies: [Microsoft Fabric, Cosmos DB, Spark, Python, Azure OpenAI]
   repo: https://github.com/AzureCosmosDB/cosmos-fabric-samples/tree/main/reverse-etl
   repo_label: Reverse ETL sample
-  detail_label: Launch and customer feedback
+  detail_label: Fabric launch and reverse ETL
   detail_url: https://devblogs.microsoft.com/cosmosdb/cosmos-db-fabric-mirroring-ga/
   evidence_url: https://github.com/AzureCosmosDB/cosmos-fabric-samples/commit/22817cdb5075b90291f56f0d5c6ebfe610f44517
   image:
@@ -149,7 +150,7 @@
     width: 767
     height: 661
     alt: Reverse ETL sample showing a natural-language query and similar customer records.
-    caption: A sample application uses Cosmos DB to serve results from Fabric analytics.
+    caption: The Customer 360 sample ranks profiles from Fabric by how closely they match a natural-language search.
     source_url: https://github.com/AzureCosmosDB/cosmos-fabric-samples/blob/main/reverse-etl/webapp/static/media/webux.png
 
 - id: cosmos-db-design-patterns

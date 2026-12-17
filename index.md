@@ -7,7 +7,7 @@ image: /assets/img/mark-head.jpg
 
 <div class="home-intro">
   <h1>{{ page.title | escape }}</h1>
-  <p>I lead product teams at Microsoft focused on Azure Cosmos DB, Fabric integration, and developer experience. I build software to understand where customers get stuck and what we should change.</p>
+  <p>At Microsoft, I help shape the direction of Azure Cosmos DB. I start by listening to customers to understand what they're trying to accomplish and what they can't afford to change. I write code to test whether our product strategy works in their world.</p>
 </div>
 
 <section class="section-block leadership" id="leadership" aria-labelledby="leadership-title">
